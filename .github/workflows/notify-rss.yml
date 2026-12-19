@@ -24,6 +24,7 @@ jobs:
           {
             "event_type": "release_published",
             "client_payload": {
+              "repository": "CrashMyKSP",
               "feeds": [
                 {
                   "name": "crashmyksp-main",
